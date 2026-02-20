@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base style for all calculator buttons -->
+    <style name="CalculatorButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/button_background</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- Style for the larger '0' button -->
+    <style name="CalculatorButton.Large" parent="CalculatorButton">
+        <item name="android:layout_weight">2</item>
+    </style>
+
+    <!-- Style for the '=' button -->
+    <style name="CalculatorButton.Equals" parent="CalculatorButton">
+        <item name="android:background">@drawable/button_equals_background</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+</resources>

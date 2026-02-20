@@ -1,0 +1,9 @@
+<resources>
+
+    <style name="Theme.SimpleCalculator" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- By changing the parent to a non-MaterialComponents theme, we opt out of Material You dynamic coloring. -->
+        <!-- We also set the default button style to our custom one. -->
+        <item name="buttonStyle">@style/CalculatorButton</item>
+    </style>
+
+</resources>
